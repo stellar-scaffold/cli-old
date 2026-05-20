@@ -39,7 +39,7 @@ All names are normalized before storage:
 - Install the registry CLI:
 
 ```bash
-cargo install --git https://github.com/theahaco/scaffold-stellar stellar-registry-cli
+cargo install --git https://github.com/stellar-registry/cli stellar-registry-cli
 ```
 
 ## Commands

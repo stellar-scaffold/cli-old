@@ -263,7 +263,7 @@ fn main() {
 }
 ```
 
-The `ext-types` crate uses `#[serde(flatten)]` so the Rust structs compose naturally while the wire format stays flat. See the [crate README](https://github.com/theahaco/scaffold-stellar/tree/main/crates/stellar-scaffold-ext-types) for the full type reference.
+The `ext-types` crate uses `#[serde(flatten)]` so the Rust structs compose naturally while the wire format stays flat. See the [crate README](https://github.com/stellar-scaffold/cli/tree/main/crates/stellar-scaffold-ext-types) for the full type reference.
 
 ### TypeScript / Node.js
 
@@ -329,4 +329,4 @@ And register it in `environments.toml`:
 extensions = ["reporter"]
 ```
 
-Browse the [source code](https://github.com/theahaco/scaffold-stellar/tree/main/crates/stellar-scaffold-reporter) and its [README](https://github.com/theahaco/scaffold-stellar/tree/main/crates/stellar-scaffold-reporter/README.md) to see a complete, real-world extension that handles all eight hooks.
+Browse the [source code](https://github.com/stellar-scaffold/cli/tree/main/crates/stellar-scaffold-reporter) and its [README](https://github.com/stellar-scaffold/cli/tree/main/crates/stellar-scaffold-reporter/README.md) to see a complete, real-world extension that handles all eight hooks.
